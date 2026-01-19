@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    background: #ff9900;
+    padding: 20px;
+    color: #000;
+}
+
+.hero {
+    padding: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.packages {
+    padding: 20px;
+}
+
+.card {
+    background: #222;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.how {
+    padding: 20px;
+    background: #1a1a1a;
+}
+
+footer {
+    background: #000;
+    padding: 10px;
+    font-size: 14px;
+}
